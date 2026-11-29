@@ -516,6 +516,25 @@ body.off-scroll {
      margin-top: var(--space-md);
 }
 
+.work-gallery {
+     width: 80vw;
+     margin: 0 auto;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+}
+.work-gallery .headline {
+     margin-bottom: var(--space-md);
+}
+
+.gallery {
+     width: 100%;
+     display: grid;
+     grid-template-columns: repeat(4, 1fr);
+     border: 1px solid red;
+     gap: var(--space-md);
+}
+
 
 @media (max-width: 800px) {
      .mobile-disappear {
