@@ -33,3 +33,18 @@ window.addEventListener("scroll", () => {
      }, 2000);
 
 })
+
+//slider work-gallery
+
+const prevBtn = document.querySelector(".prevBtn");
+const nextBtn = document.querySelector(".nextBtn");
+const Slider = document.querySelector(".observer");
+let slidervalueDesktop = 400
+
+
+prevBtn.addEventListener("click", () => {
+     Slider.scrollBy({ left: -slidervalueDesktop, behavior: "smooth" });
+})
+nextBtn.addEventListener("click", () => {
+     Slider.scrollBy({ left: slidervalueDesktop, behavior: "smooth" });
+})
