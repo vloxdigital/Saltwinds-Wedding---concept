@@ -703,6 +703,79 @@ body.off-scroll {
      color: var(--accent-color);
 }
 
+.form {
+     width: 80vw;
+     margin: 0 auto;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     padding: var(--space-xxl) 0px;
+}
+form {
+     margin-top: var(--space-lg);
+     display: flex;
+     flex-direction: column;
+     width: 100%;
+}
+form input, form select, form textarea {
+     padding: var(--space-lg);
+     background: #faf5f1;
+     border: none;
+     
+}
+form label {
+     padding-top: var(--space-lg);
+     padding-bottom: var(--space-sm);
+}
+
+.form .headline {
+     margin-bottom: var(--space-md);
+}
+
+form textarea {
+     min-height: 400px;;
+}
+
+form .cta {
+     margin-top: var(--space-lg);
+     padding: var(--space-lg)
+}
+
+.footer ul {
+     display: flex;
+     flex-direction: column;
+     gap: var(--space-lg);
+     padding-top: var(--space-lg);
+}
+
+.footer {
+     width: 100%;
+     background: var(--accent-color);
+     padding: var(--space-xxl);
+}
+
+.footer-grid {
+     display: flex;
+     justify-content: center;
+     gap: var(--space-xxl);
+}
+
+.footer-card {
+
+}
+
+footer li {
+     cursor: pointer;
+}
+
+main {
+     padding-bottom: 0px;;
+}
+
+footer {
+     padding: 0px;
+}
+
 @media (max-width: 800px) {
      .mobile-disappear {
           display: none;
