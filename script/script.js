@@ -48,3 +48,37 @@ prevBtn.addEventListener("click", () => {
 nextBtn.addEventListener("click", () => {
      Slider.scrollBy({ left: slidervalueDesktop, behavior: "smooth" });
 })
+
+const addAnimation = document.querySelectorAll(".animate");
+const addAnimationbottom = document.querySelectorAll(".animate-bottom");
+const addAnimationtop = document.querySelectorAll(".animate-top");
+const addAnimationleft = document.querySelectorAll(".animate-left");
+const addAnimationright = document.querySelectorAll(".animate-right");
+
+const observer = new IntersectionObserver((entries) => {
+     entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+               entry.target.classList.add("show");
+          } else {
+               entry.target.classList.remove("show");
+          }
+     })
+}, {
+     threshold: 0.3
+})
+
+addAnimation.forEach(function(el) {
+     observer.observe(el);
+})
+addAnimationbottom.forEach(function(el) {
+     observer.observe(el);
+})
+addAnimationtop.forEach(function(el) {
+     observer.observe(el);
+})
+addAnimationleft.forEach(function(el) {
+     observer.observe(el);
+})
+addAnimationright.forEach(function(el) {
+     observer.observe(el);
+})
